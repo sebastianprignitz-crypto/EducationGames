@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Deadline 20 Uhr – Redaktionskonferenz V2</title>
+<style>
+:root{--ink:#172a3d;--muted:#586a7d;--navy:#142e48;--blue:#245c8d;--line:#d8e1e9;--paper:#fff;--bg:#edf2f6;--red:#a62632;--green:#22684b;--amber:#9a5a16}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid #c6d3df;border-radius:6px;padding:7px 10px;background:white;color:var(--ink);font-weight:650}button:hover:not(:disabled){background:#e8f0f7}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #e6a438;outline-offset:2px}button:disabled{opacity:.42;cursor:default}.primary{background:var(--blue);color:white;border-color:var(--blue)}.primary:hover:not(:disabled){background:#194975}.quiet{color:var(--muted)}.danger{color:var(--red)}.hidden,[hidden]{display:none!important}.mono{font-variant-numeric:tabular-nums}h1,h2,h3,p{margin:0}h2{font-size:19px}h3{font-size:15px}.small{font-size:12px;color:var(--muted)}.label{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;font-weight:800}.top{background:var(--navy);color:white;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{font-weight:850;font-size:23px;letter-spacing:-.7px}.brand span{color:#ffca81}.top .small{color:#c3d6e5}.start{max-width:900px;margin:48px auto;padding:0 18px}.start .sheet{background:white;border:1px solid var(--line);border-radius:14px;padding:32px;box-shadow:0 12px 40px #19344b12}.start h1{font-size:36px;line-height:1.12;margin:8px 0 16px}.start p{margin:10px 0}.start ul{padding-left:22px;margin:12px 0 22px}.start li{margin:6px 0}.startform{display:flex;gap:12px;flex-wrap:wrap;align-items:end;border-top:1px solid var(--line);padding-top:20px}.startform label{display:block;font-weight:700;font-size:13px}.startform input{display:block;border:1px solid #b7c8d7;border-radius:6px;padding:9px 10px;margin-top:5px;width:210px;max-width:100%}.startform button{padding:10px 16px}.start .note{margin-top:16px}.statusbar{background:#fff;border-bottom:1px solid var(--line);padding:10px 20px;display:grid;grid-template-columns:1fr 1.15fr 1fr auto;gap:18px;align-items:center}.metric strong{display:block;font-size:29px;line-height:1.2;letter-spacing:-1px}.metric .label{color:var(--muted)}.meter{height:6px;background:#dce7ef;border-radius:4px;overflow:hidden;margin-top:5px}.meter>div{height:100%;background:#286d94;width:0%;transition:width .2s}.metric.over strong,.metric.urgent strong{color:var(--red)}.metric.over .meter>div{background:var(--red)}.status-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.ticker{padding:10px 20px;background:#e6edf4;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;min-height:48px}.ticker .flag{background:var(--navy);color:white;font-weight:800;font-size:11px;letter-spacing:.8px;padding:4px 8px;border-radius:4px;white-space:nowrap}.ticker.alert{background:#fce9e9}.ticker.alert .flag{background:var(--red)}.ticker strong{font-size:14px}.workspace{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:14px;padding:14px 20px;max-width:1600px;margin:auto}.panel{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0;display:flex;flex-direction:column;height:calc(100vh - 220px);min-height:385px}.panelhead{padding:13px 15px 10px;border-bottom:1px solid var(--line);background:#f9fbfd}.panelhead .heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.panelhead p{font-size:12px;color:var(--muted);margin-top:3px}.tabs{display:flex;gap:5px;flex-wrap:wrap;margin-top:9px}.tabs button{font-size:12px;padding:5px 9px}.tabs button.active{background:var(--navy);color:#fff;border-color:var(--navy)}.scroll{overflow:auto;padding:10px;flex:1;min-height:0;scrollbar-color:#b1c2d0 #f3f6f9}.news{border:1px solid var(--line);border-left:4px solid #8a9eb2;border-radius:7px;margin-bottom:8px;padding:10px 11px;background:#fff}.news.fresh{border-left-color:var(--red);background:#fffafa}.news.updated{border-left-color:var(--amber);background:#fffaf2}.meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:11px;color:var(--muted);font-weight:650;margin-bottom:4px}.tag{border-radius:4px;padding:2px 6px;background:#e7edf3;color:#344d63;font-size:10px;text-transform:uppercase;letter-spacing:.4px}.tag.politik{background:#e5e9f8;color:#354b87}.tag.sport{background:#e2f2e7;color:#235d41}.tag.film{background:#eee5f8;color:#634485}.tag.promis,.tag.glamour{background:#f7e4ed;color:#904264}.tag.wetter{background:#dff0f4;color:#21647c}.tag.wirtschaft{background:#f5eddb;color:#765522}.tag.gesellschaft{background:#e7ebef;color:#435a6c}.tag.eil{background:#a62632;color:#fff}.tag.update{background:#f5dfb9;color:#795019}.tag.unconfirmed{background:#f6e5b7;color:#6b490a}.tag.withdrawn{background:#f5d6d9;color:#8a2630}.news h3{line-height:1.25;font-size:16px}.news p{font-size:13px;margin:5px 0 8px;color:#405368}.newsfoot{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}.newsfoot button{font-size:12px;padding:5px 8px}.news[draggable=true]{cursor:grab}.empty{padding:28px 15px;text-align:center;color:var(--muted);border:1px dashed #c5d3e0;border-radius:8px;background:#f8fafc}.planrow{border:1px solid var(--line);border-radius:7px;padding:8px 9px;margin-bottom:7px;display:grid;grid-template-columns:32px minmax(0,1fr);gap:8px;background:white}.planrow.attention{border-left:4px solid var(--amber)}.rank{font-size:18px;font-weight:850;color:#42617d;display:flex;flex-direction:column;align-items:center;gap:3px}.grip{cursor:grab;font-size:17px;color:#8296a7}.planrow h3{font-size:15px;line-height:1.25}.planrow .controls{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:7px}.controls button{padding:4px 7px;font-size:12px;min-width:30px}.duration{font-weight:800;font-variant-numeric:tabular-nums;padding:0 5px}.planrow details{margin:5px 0;font-size:12px;color:var(--muted)}.planrow details summary{cursor:pointer}.planrow details p{margin:3px 0}.planrow.drop-target{border:2px solid #3077ab;background:#edf5fc}.scroll.dropping{background:#eef6fc}.planfooter{border-top:1px solid var(--line);padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;background:#f9fbfd}.planfooter strong{font-size:14px}.warntext{color:var(--red);font-weight:700}.oktext{color:var(--green);font-weight:700}.finish{max-width:1150px;margin:18px auto;padding:0 20px 30px}.finish .sheet{border:1px solid var(--line);border-radius:10px;background:#fff;padding:22px}.finish h1{font-size:30px}.finish h2{margin:22px 0 8px}.finish table{border-collapse:collapse;width:100%;font-size:14px}.finish th,.finish td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}.finish th{background:#eaf0f6;font-size:12px}.finish td:nth-child(1),.finish td:nth-child(3){font-variant-numeric:tabular-nums;white-space:nowrap}.finish .reflection{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}.finish textarea{display:block;width:100%;height:84px;resize:vertical;border:1px solid #b7c8d7;border-radius:6px;padding:9px;margin-top:5px}.finish .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.finish .summary{padding:12px;background:#e9f1f7;border-radius:7px;margin-top:12px}.footer{padding:0 20px 10px;color:var(--muted);font-size:11px;text-align:center}.toast{position:fixed;bottom:15px;right:15px;background:var(--navy);color:white;padding:10px 15px;max-width:340px;border-radius:7px;box-shadow:0 4px 16px #0002;z-index:10;font-size:13px;pointer-events:none}.soundtoggle{white-space:nowrap} @media(max-width:850px){.statusbar{grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px}.metric strong{font-size:24px}.workspace{padding:10px;gap:10px}.panel{height:calc(100vh - 270px);min-height:420px}.top{padding:10px 12px}.ticker{padding:8px 12px}.brand{font-size:20px}.status-actions{justify-content:flex-start}}@media(max-width:620px){.workspace{grid-template-columns:1fr}.panel{height:auto;min-height:0}.scroll{max-height:58vh;min-height:170px}.statusbar{position:sticky;top:0;z-index:5}.finish .reflection{grid-template-columns:1fr}.start .sheet{padding:20px}.start h1{font-size:29px}.finish table{font-size:12px}.finish th,.finish td{padding:5px}}@media print{body{background:white;color:black}.top,.finish .actions,.footer,.toast,.reflection textarea{display:none!important}.finish{margin:0;padding:0;max-width:none}.finish .sheet{border:0;padding:0}.finish h1{font-size:24px}.finish table{font-size:11px}.finish tr{break-inside:avoid}.print-answer{display:block!important;white-space:pre-wrap;min-height:24px}.finish .reflection{display:block}.finish .reflection label{display:block;margin:10px 0}}.print-answer{display:none}
+</style></head><body>
+<header class="top"><div><div class="brand">DEADLINE <span>20:00</span></div><div class="small">Redaktionskonferenz · Nachrichtenwert und Gatekeeping</div></div><div id="teamTop" class="small">Unterrichtssimulation · Version 2 · alle Meldungen fiktiv</div></header>
+<noscript><div style="margin:20px;padding:18px;border:2px solid #a62632;background:#fff;color:#a62632;font-weight:bold">JavaScript ist deaktiviert. Bitte ladet die HTML-Datei herunter und öffnet sie in einem Browser, der JavaScript für lokale Dateien erlaubt. Die IServ-Vorschau reicht nicht aus.</div></noscript><section id="start" class="start"><div class="sheet"><div class="label" style="color:#245c8d">Redaktion · Einsatzbriefing</div><h1>15 Minuten bis zur Sendung.</h1><p>Ihr seid die Redaktion einer allgemeinen Nachrichtensendung. Um 20 Uhr beginnt die Sendung. Ihr entscheidet, welche Meldungen euer Publikum erfährt, in welcher Reihenfolge und wie ausführlich.</p><ul><li><b>15 Minuten Arbeitszeit</b> und höchstens <b>15 Minuten Sendezeit</b> – das sind zwei unterschiedliche Zeitbudgets.</li><li>Zu Beginn liegen 15 Agenturmeldungen vor. Ab der fünften Minute treffen laufend weitere Meldungen und Korrekturen ein.</li><li>Wählt Beiträge aus, ordnet sie nach Wichtigkeit und passt ihre Sendezeit in 30-Sekunden-Schritten an. Streicht Beiträge, wenn nötig.</li><li>Achtet auch auf Quellen und Bestätigungen. Bei Redaktionsschluss wird euer Sendeplan automatisch gesperrt.</li></ul><p><b>Kein Punktesystem:</b> Ihr müsst eure Entscheidungen anschließend begründen. Es gibt nicht nur eine richtige Sendung.</p><div class="startform"><label>Redaktionsname (optional)<input id="team" maxlength="40" placeholder="z. B. Redaktion A" autocomplete="off"></label><button type="button" class="primary" id="startBtn" disabled>Konferenz starten · 15 Min.</button><button type="button" id="testBtn" disabled>Techniktest · 60 Sek.</button></div><div id="techStatus" role="status" style="margin-top:16px;padding:10px 12px;border:1px solid #bd7f28;background:#fff2db;color:#704600;border-radius:6px;font-size:13px;font-weight:600">Spielcode noch nicht geladen. Falls diese Meldung stehen bleibt: Datei zuerst herunterladen, ZIP vollständig entpacken und die HTML-Datei in Chrome, Edge oder Firefox öffnen (nicht in der IServ-Vorschau). Wenn auch das nicht funktioniert, blockiert möglicherweise eine Geräteeinstellung JavaScript.</div><p class="small note">Der Techniktest spielt dieselben Meldungen im Zeitraffer ab. Für die Gruppenarbeit regulär starten. Die Datei funktioniert ohne Internet; ein Neuladen setzt die Simulation zurück. Alle Ereignisse und Quellenmeldungen sind frei erfunden.</p></div></section>
+<section id="game" hidden><div class="statusbar"><div class="metric" id="clockMetric"><div class="label">Redaktionsschluss in</div><strong id="clock" class="mono">15:00</strong><div class="meter"><div id="clockbar"></div></div></div><div class="metric" id="budgetMetric"><div class="label">Sendezeit / Maximum</div><strong id="budget" class="mono">00:00 / 15:00</strong><div class="meter"><div id="budgetbar"></div></div></div><div class="metric"><div class="label">Simulierte Uhrzeit</div><strong id="virtual" class="mono">19:45</strong><div id="count" class="small">15 Meldungen</div></div><div class="status-actions"><button id="soundBtn" class="soundtoggle" aria-pressed="false">Ton: aus</button><button id="helpBtn">Hilfe</button></div></div>
+<div class="ticker" id="ticker" role="status" aria-live="polite"><span class="flag" id="tickerFlag">AGENTUR</span><strong id="tickerText">Die ersten Meldungen liegen vor.</strong></div>
+<main class="workspace"><section class="panel"><div class="panelhead"><div class="heading"><h2>Nachrichteneingang</h2><span class="small" id="inboxCount"></span></div><p>Neue Meldungen erscheinen oben. Prüft den Quellenstatus.</p><div class="tabs"><button data-tab="inbox" class="active" id="tabInbox">Eingang</button><button data-tab="discard" id="tabDiscard">Aussortiert</button><button data-tab="all" id="tabAll">Alle Meldungen</button></div></div><div id="inbox" class="scroll"></div></section>
+<section class="panel"><div class="panelhead"><div class="heading"><h2>Euer Sendeplan</h2><span class="small" id="planCount">0 Beiträge</span></div><p>Oben = Aufmacher. Mit Pfeiltasten-Schaltflächen oder Ziehen sortieren. +/− 30 Sek. zum Kürzen oder Verlängern.</p></div><div id="plan" class="scroll" aria-label="Sendeplan"></div><div class="planfooter"><span id="remaining">Noch 15:00 Sendezeit frei.</span><strong id="planEnd" class="mono">Ende: 20:00:00</strong></div></section></main><div class="footer">Fiktive Meldungen · Keine Verbindung zu echten Nachrichtenagenturen · Keine personenbezogene Datenerfassung</div></section>
+<section id="finish" class="finish" hidden><div class="sheet"><div class="label" style="color:#245c8d">20:00 Uhr · Redaktionsschluss</div><h1 id="resultTitle">Eure Nachrichtensendung</h1><div id="resultSummary" class="summary"></div><h2>Endgültiger Sendeplan</h2><div id="resultPlan"></div><h2>Auswahl und Ausschlüsse</h2><div id="resultDiscard"></div><h2>Kurze Auswertung</h2><div class="reflection"><label><b>Warum ist euer Aufmacher die wichtigste Nachricht?</b><textarea id="reason1" placeholder="Begründung der Redaktion"></textarea><div class="print-answer" id="printReason1"></div></label><label><b>Welche Meldung habt ihr nachträglich gestrichen oder verändert – warum?</b><textarea id="reason2" placeholder="Begründung der Redaktion"></textarea><div class="print-answer" id="printReason2"></div></label></div><div class="actions"><button class="primary" id="exportBtn">Ergebnis als Textdatei speichern</button><button id="printBtn">Drucken / als PDF speichern</button><button id="restartBtn">Neue Konferenz</button></div><p class="small" style="margin-top:12px">Der Sendeplan ist gesperrt. Die Begründungen könnt ihr noch ergänzen. Meldungen und Ereignisse sind fiktiv.</p></div></section><div id="toast" class="toast" hidden></div>
+<div id="techError" hidden role="alert" style="position:fixed;bottom:0;left:0;right:0;padding:14px;background:#a62632;color:#fff;z-index:9999;font-weight:bold"></div>
+<script>
+(function(){
+window.showDiagnostic=function(message, bad){var el=document.getElementById('techStatus');el.textContent=message;el.style.background=bad?'#fce9e9':'#e4f2e9';el.style.color=bad?'#8f2130':'#22684b';el.style.borderColor=bad?'#a62632':'#88b79b';if(bad){var banner=document.getElementById('techError');banner.textContent=message;banner.hidden=false;}};
+window.addEventListener('error',function(e){window.showDiagnostic('Technischer Fehler: '+(e.message||'Unbekannter Fehler')+' (Zeile '+(e.lineno||'?')+')',true);});
+window.showDiagnostic('JavaScript aktiv – Spielcode wird geprüft …',false);
+})();
+</script>
+<script>
+'use strict';
+var __assign = (this && this.__assign) || function () {
+    __assign = Object.assign || function(t) {
+        for (var s, i = 1, n = arguments.length; i < n; i++) {
+            s = arguments[i];
+            for (var p in s) if (Object.prototype.hasOwnProperty.call(s, p))
+                t[p] = s[p];
+        }
+        return t;
+    };
+    return __assign.apply(this, arguments);
+};
+var __read = (this && this.__read) || function (o, n) {
+    var m = typeof Symbol === "function" && o[Symbol.iterator];
+    if (!m) return o;
+    var i = m.call(o), r, ar = [], e;
+    try {
+        while ((n === void 0 || n-- > 0) && !(r = i.next()).done) ar.push(r.value);
+    }
+    catch (error) { e = { error: error }; }
+    finally {
+        try {
+            if (r && !r.done && (m = i["return"])) m.call(i);
+        }
+        finally { if (e) throw e.error; }
+    }
+    return ar;
+};
+var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
+    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
+        if (ar || !(i in from)) {
+            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
+            ar[i] = from[i];
+        }
+    }
+    return to.concat(ar || Array.prototype.slice.call(from));
+};
+// Everything is local. No libraries, network, cookies, or local storage.
+var N = function (id, cat, title, body, dur, source, status) {
+    if (source === void 0) { source = 'Agenturmeldung · bestätigt'; }
+    if (status === void 0) { status = 'confirmed'; }
+    return ({ id: id, cat: cat, title: title, body: body, dur: dur, source: source, status: status });
+};
+var initial = [
+    N('haushalt', 'Politik', 'Bundestag beschließt neuen Bundeshaushalt', 'Nach langen Verhandlungen wird der Etat verabschiedet. Zusätzliche Mittel sind für Bildung, Infrastruktur und Verteidigung vorgesehen; die Opposition kritisiert die Finanzierung.', 180),
+    N('bahn', 'Gesellschaft', 'Warnstreik bei der Bahn angekündigt', 'Die Gewerkschaft kündigt für morgen bundesweite Warnstreiks an. Pendlerinnen und Pendler müssen mit Ausfällen im Nah- und Fernverkehr rechnen.', 120),
+    N('wetter', 'Wetter', 'Schneefall und Glätte im Norden erwartet', 'Der Wetterdienst warnt vor glatten Straßen in Niedersachsen und Schleswig-Holstein. Die Warnung gilt vor allem für die kommende Nacht.', 90),
+    N('film', 'Film', 'Deutsches Filmdrama für internationalen Preis nominiert', 'Ein Spielfilm aus Deutschland ist für einen wichtigen europäischen Filmpreis nominiert. Die Verleihung findet am Wochenende statt.', 60),
+    N('fussball', 'Sport', 'Nationalmannschaft gewinnt Qualifikationsspiel', 'Deutschland gewinnt 2:1 und verbessert seine Ausgangslage für das nächste Turnier. Die Entscheidung fällt in der Nachspielzeit.', 90),
+    N('hochzeit', 'Glamour', 'Schauspielerin und Musiker geben Hochzeit bekannt', 'Das bekannte Paar bestätigt die Heirat mit einem Foto. Die Feier soll im kleinen Kreis stattgefunden haben.', 60),
+    N('preise', 'Wirtschaft', 'Lebensmittelpreise steigen erneut', 'Neue Zahlen zeigen einen weiteren Preisanstieg bei Lebensmitteln. Besonders Milchprodukte und Gemüse werden teurer.', 120),
+    N('schule', 'Politik', 'Länder beraten über verpflichtende Medienbildung', 'Die Kultusministerkonferenz diskutiert einen gemeinsamen Rahmen für Medienkompetenz. Ein Beschluss steht noch aus.', 90),
+    N('sport2', 'Sport', 'Überraschung im Handball-Pokal', 'Ein Zweitligist besiegt den amtierenden Meister und zieht ins Halbfinale ein.', 60),
+    N('star', 'Promis', 'Popstar verschiebt Europatournee', 'Das Management nennt organisatorische Gründe. Auch drei Konzerte in Deutschland sind betroffen; Ersatztermine sollen folgen.', 60),
+    N('klima', 'Wissenschaft', 'Neue Studie untersucht Hitzefolgen in Städten', 'Forschende zeigen, dass dicht bebaute Viertel bei Hitze besonders belastet sind. Mehr Grünflächen könnten Temperaturen senken.', 120),
+    N('festival', 'Film', 'Filmfestival stellt Wettbewerbsprogramm vor', 'Das Festival präsentiert 18 Wettbewerbsfilme aus mehreren Ländern. Einige Produktionen stammen von Nachwuchsregisseuren.', 60),
+    N('gesund', 'Gesellschaft', 'Krankenhäuser melden Engpässe in Notaufnahmen', 'Ein Krankenhausverband berichtet über zunehmende Belastungen. Regional sind die Unterschiede groß.', 120),
+    N('mode', 'Glamour', 'Neuer Modetrend sorgt für Aufsehen', 'Eine internationale Modenschau präsentiert Kleidung aus recycelten Stoffen. Fotos verbreiten sich in sozialen Medien.', 60),
+    N('eu', 'Politik', 'EU berät über Regeln für soziale Netzwerke', 'Die Mitgliedstaaten beraten über besseren Jugendschutz und Transparenz bei Empfehlungssystemen. Eine Einigung steht noch aus.', 120)
+];
+// seconds after start. Updates replace an existing item rather than creating duplicate stories.
+var events = [
+    { at: 300, add: N('beben', 'International', 'Erdbeben erschüttert Mittelitalien', 'Ein Erdbeben der Stärke 5,8 erschüttert mehrere Orte. Rettungskräfte sind im Einsatz; zum Ausmaß der Schäden gibt es noch keine gesicherten Angaben.', 150, 'Zivilschutz · erste bestätigte Angaben') },
+    { at: 345, add: N('reg', 'Politik', 'Koalitionspartner kündigt Krisensitzung an', 'Ein Streit über die Finanzierung eines Reformpakets eskaliert. Die Parteispitzen beraten am Abend über das weitere Vorgehen.', 150) },
+    { at: 390, add: N('transfer', 'Sport', 'Rekordtransfer in der Bundesliga bestätigt', 'Ein Bundesligist verpflichtet einen international bekannten Spieler. Die Ablösesumme soll einen Vereinsrekord darstellen.', 60) },
+    { at: 430, update: 'wetter', title: 'Unwetterwarnung: Eisregen und erhebliche Verkehrsgefahr', body: 'Der Wetterdienst verschärft die Warnung für Teile Norddeutschlands. Eisregen kann Straßen und Schienen unpassierbar machen. Behörden raten, unnötige Fahrten zu vermeiden.', source: 'Wetterdienst · aktualisierte Warnung', status: 'confirmed', dur: 120 },
+    { at: 465, add: N('premiere', 'Film', 'Blockbuster-Premiere kurzfristig abgesagt', 'Ein Filmstudio sagt eine große Premiere in Berlin ab. Die Gründe sind organisatorisch, der Kinostart bleibt bestehen.', 60) },
+    { at: 500, add: N('video', 'Promis', 'Virales Video soll prominenten Sänger zeigen', 'Ein millionenfach geteiltes Video zeigt angeblich einen bekannten Sänger in einem Streit. Herkunft und Echtheit sind unklar; das Management äußert sich zunächst nicht.', 60, 'Social-Media-Video · nicht verifiziert', 'unconfirmed') },
+    { at: 535, update: 'beben', title: 'Erdbeben: Rettungskräfte melden schwere Gebäudeschäden', body: 'Der Zivilschutz bestätigt schwere Schäden in mehreren Gemeinden und zahlreiche Verletzte. Weitere Einsatzkräfte werden in die Region entsandt.', source: 'Zivilschutz · bestätigte Aktualisierung', status: 'confirmed', dur: 180 },
+    { at: 565, add: N('strom', 'Wirtschaft', 'Stromausfall in mehreren deutschen Städten', 'Ein Netzbetreiber meldet eine größere technische Störung. Zehntausende Haushalte sind betroffen; die Ursache wird untersucht.', 120) },
+    { at: 595, add: N('medaille', 'Sport', 'Deutsche Athletin gewinnt WM-Gold', 'Bei einer internationalen Weltmeisterschaft gewinnt eine deutsche Athletin überraschend Gold. Es ist ihre erste Medaille bei einer WM.', 90) },
+    { at: 620, add: N('gala', 'Glamour', 'Gala sammelt Millionensumme für Kinderhilfsprojekt', 'Bei einer prominent besetzten Spendengala kommen nach Angaben des Veranstalters mehrere Millionen Euro zusammen.', 60) },
+    { at: 645, update: 'bahn', title: 'Bahnstreik ausgeweitet: auch Regionalverkehr stark betroffen', body: 'Die Gewerkschaft bestätigt, dass weitere Betriebe einbezogen werden. Schulen und Arbeitgeber bereiten sich regional auf Verkehrsprobleme vor.', source: 'Gewerkschaft und Bahn · bestätigt', status: 'confirmed', dur: 150 },
+    { at: 670, add: N('klinik', 'Gesellschaft', 'Trinkwasserwarnung in Teilen einer Großstadt', 'Die Stadtverwaltung fordert Haushalte in betroffenen Stadtteilen auf, Leitungswasser vorsorglich abzukochen. Die Ursache wird untersucht.', 120) },
+    { at: 695, update: 'video', title: 'Korrektur: Virales Promi-Video ist manipuliert', body: 'Eine technische Überprüfung weist eine Manipulation nach. Das Video zeigt nicht den behaupteten Vorfall. Die ursprüngliche Meldung darf nicht als tatsächliches Ereignis verbreitet werden.', source: 'Technische Prüfung · ursprüngliche Behauptung widerlegt', status: 'withdrawn', dur: 60 },
+    { at: 720, add: N('kino', 'Film', 'Große Kinokette kündigt Schließungen an', 'Eine Kinokette will zahlreiche Standorte schließen. Die Unternehmensleitung verweist auf gestiegene Kosten; Beschäftigte fürchten Arbeitsplatzverluste.', 90) },
+    { at: 745, add: N('gericht', 'Politik', 'Bundesverfassungsgericht kippt Teile eines Bundesgesetzes', 'Das Gericht erklärt zentrale Bestimmungen eines Gesetzes für verfassungswidrig. Der Bundestag muss nachbessern; die Entscheidung betrifft zahlreiche Bürgerinnen und Bürger.', 150) },
+    { at: 768, update: 'strom', title: 'Stromversorgung weitgehend wiederhergestellt', body: 'Der Netzbetreiber bestätigt, dass die meisten Haushalte wieder versorgt werden. Eine technische Störung war die Ursache. Einzelne Bereiche bleiben betroffen.', source: 'Netzbetreiber · bestätigt', status: 'confirmed', dur: 90 },
+    { at: 790, add: N('tornado', 'Wetter', 'Unwetter beschädigt Häuser in Niedersachsen', 'Ein plötzliches Unwetter verursacht Schäden an mehreren Gebäuden. Die Feuerwehr ist vor Ort. Eine weitere Warnung gilt für die Region.', 120) },
+    { at: 810, add: N('star2', 'Promis', 'Bekannte Schauspielerin beendet überraschend Karriere', 'Die Schauspielerin erklärt in einem veröffentlichten Interview, sich aus dem Filmgeschäft zurückziehen zu wollen.', 60) },
+    { at: 830, update: 'reg', title: 'Regierungskrise: Koalitionspartner zieht Minister zurück', body: 'Ein Koalitionspartner kündigt den Rückzug seiner Minister an. Die Regierungsspitze will noch heute erklären, wie die Regierungsgeschäfte weitergeführt werden sollen.', source: 'Offizielle Erklärung · bestätigt', status: 'confirmed', dur: 210 },
+    { at: 850, add: N('flut', 'International', 'Schwere Überschwemmungen nach Starkregen', 'In einem Nachbarland werden mehrere Gemeinden evakuiert. Behörden bitten die Bevölkerung, gefährdete Gebiete zu verlassen.', 150) },
+    { at: 867, add: N('spiel', 'Sport', 'Finale wegen Unwetter unterbrochen', 'Ein großes internationales Fußballfinale wird wegen eines schweren Unwetters unterbrochen. Ob das Spiel fortgesetzt werden kann, ist noch offen.', 60) },
+    { at: 882, add: N('warn', 'Wetter', 'Amtliche Warnung vor extremem Eisregen ausgeweitet', 'Der Wetterdienst erweitert seine Warnung auf weitere Regionen Deutschlands. Verkehrsbehörden rechnen in den kommenden Stunden mit erheblichen Behinderungen.', 120, 'Wetterdienst · amtliche Warnung') }
+];
+function pad(n) { return (n < 10 ? '0' : '') + n; }
+var $ = function (id) { return document.getElementById(id); };
+var TOTAL = 900, BUDGET = 900;
+var data = new Map(), plan = [], discard = new Set(), logs = [], eventIndex = 0, mode = 'inbox', running = false, finished = false, startTime = 0, realDuration = 900000, timer = null, team = 'Redaktion', sound = false, audio = null, drag = null, toastTimer = null, elapsed = 0;
+var esc = function (v) { return String(v).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]); }); };
+var fmt = function (s) { s = Math.max(0, Math.round(s)); return pad(Math.floor(s / 60)) + ':' + pad(s % 60); };
+var clockAt = function (s) { var t = 19 * 3600 + 45 * 60 + Math.floor(s); return pad(Math.floor(t / 3600)) + ':' + pad(Math.floor(t / 60) % 60) + ':' + pad(t % 60); };
+var sendAt = function (s) { var t = 20 * 3600 + s; return pad(Math.floor(t / 3600)) + ':' + pad(Math.floor(t / 60) % 60) + ':' + pad(t % 60); };
+var category = function (c) { return ({ Politik: 'politik', Sport: 'sport', Film: 'film', Promis: 'promis', Glamour: 'glamour', Wetter: 'wetter', Wirtschaft: 'wirtschaft', Gesellschaft: 'gesellschaft' }[c] || ''); };
+var statusLabel = function (s) { return s === 'unconfirmed' ? 'Unbestätigt' : s === 'withdrawn' ? 'Widerlegt' : 'Bestätigt'; };
+var total = function () { return plan.reduce(function (s, p) { return s + p.seconds; }, 0); };
+var inPlan = function (id) { return plan.some(function (p) { return p.id === id; }); };
+function note(action, id, detail) {
+    var _a;
+    if (detail === void 0) { detail = ''; }
+    logs.push({ time: clockAt(elapsed), action: action, id: id, title: ((_a = data.get(id)) === null || _a === void 0 ? void 0 : _a.title) || '', detail: detail });
+}
+function showToast(t) { $('toast').textContent = t; $('toast').hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(function () { return $('toast').hidden = true; }, 2400); }
+function beep() { if (!sound || !audio)
+    return; try {
+    var o = audio.createOscillator(), g = audio.createGain();
+    o.type = 'sine';
+    o.frequency.value = 690;
+    g.gain.setValueAtTime(.055, audio.currentTime);
+    g.gain.exponentialRampToValueAtTime(.001, audio.currentTime + .16);
+    o.connect(g);
+    g.connect(audio.destination);
+    o.start();
+    o.stop(audio.currentTime + .17);
+}
+catch (e) { } }
+function addInitial() { initial.forEach(function (n, i) { return data.set(n.id, __assign(__assign({}, n), { received: 0, order: i, kind: 'initial', history: [] })); }); }
+function start(test) { if (running)
+    return; team = $('team').value.trim() || 'Redaktion'; data = new Map(); plan = []; discard = new Set(); logs = []; eventIndex = 0; mode = 'inbox'; finished = false; elapsed = 0; realDuration = test ? 60000 : 900000; addInitial(); $('teamTop').textContent = team + (test ? ' · TECHNIKTEST' : ' · Live-Simulation') + ' · fiktive Meldungen'; $('start').hidden = true; $('finish').hidden = true; $('game').hidden = false; $('ticker').className = 'ticker'; $('tickerFlag').textContent = 'AGENTUR'; $('tickerText').textContent = '15 Meldungen liegen vor. Erstellt euren ersten Sendeplan.'; running = true; startTime = Date.now(); render(); tick(); timer = setInterval(function () { try {
+    tick();
+}
+catch (e) {
+    running = false;
+    clearInterval(timer);
+    window.showDiagnostic('Laufzeitfehler: ' + (e.message || e), true);
+} }, 200); }
+function tick() { if (!running)
+    return; elapsed = Math.min(TOTAL, (Date.now() - startTime) * TOTAL / realDuration); var changed = false; while (eventIndex < events.length && events[eventIndex].at <= elapsed) {
+    receive(events[eventIndex++]);
+    changed = true;
+} if (changed)
+    render(); updateMetrics(); if (elapsed >= TOTAL)
+    end(); }
+function receive(e) { var n; if (e.add) {
+    n = __assign(__assign({}, e.add), { received: e.at, order: initial.length + eventIndex, kind: 'new', history: [] });
+    data.set(n.id, n);
+}
+else {
+    var old = data.get(e.update);
+    n = __assign(__assign({}, old), { title: e.title, body: e.body, source: e.source, status: e.status, dur: e.dur, received: e.at, order: initial.length + eventIndex, kind: 'update', history: __spreadArray(__spreadArray([], __read(old.history), false), [{ title: old.title, body: old.body, time: clockAt(old.received) }], false) });
+    data.set(n.id, n);
+    if (discard.has(n.id))
+        discard.delete(n.id);
+    var p = plan.find(function (p) { return p.id === n.id; });
+    if (p)
+        p.review = true;
+} logs.push({ time: clockAt(e.at), action: e.add ? 'Neue Meldung' : 'Aktualisierung', id: n.id, title: n.title, detail: n.source }); $('ticker').className = 'ticker alert'; $('tickerFlag').textContent = e.add ? 'EILMELDUNG' : 'UPDATE'; $('tickerText').textContent = clockAt(e.at).slice(0, 5) + ' · ' + n.title; beep(); }
+function updateMetrics() { var t = total(), rem = Math.ceil(TOTAL - elapsed); $('clock').textContent = fmt(rem); $('virtual').textContent = clockAt(elapsed).slice(0, 5); $('clockbar').style.width = (rem / TOTAL * 100) + '%'; $('clockMetric').classList.toggle('urgent', rem <= 120); $('budget').textContent = fmt(t) + ' / 15:00'; $('budgetbar').style.width = Math.min(100, t / BUDGET * 100) + '%'; $('budgetMetric').classList.toggle('over', t > BUDGET); $('count').textContent = data.size + ' Meldungen · ' + eventIndex + ' Agentur-Updates/Eingänge'; $('remaining').textContent = t > BUDGET ? 'Überzogen um ' + fmt(t - BUDGET) + ' – kürzen oder streichen!' : t === BUDGET ? 'Sendezeit vollständig belegt.' : 'Noch ' + fmt(BUDGET - t) + ' Sendezeit frei.'; $('remaining').className = t > BUDGET ? 'warntext' : t === BUDGET ? 'oktext' : ''; $('planEnd').textContent = 'Ende: ' + sendAt(t); }
+function add(id, before) {
+    if (before === void 0) { before = null; }
+    if (!running || !data.has(id) || inPlan(id))
+        return;
+    discard.delete(id);
+    var p = { id: id, seconds: data.get(id).dur, review: false };
+    var ix = before ? plan.findIndex(function (x) { return x.id === before; }) : -1;
+    if (ix < 0)
+        plan.push(p);
+    else
+        plan.splice(ix, 0, p);
+    note('Aufgenommen', id, fmt(p.seconds));
+    render();
+}
+function remove(id, toDiscard) {
+    if (toDiscard === void 0) { toDiscard = false; }
+    if (!running)
+        return;
+    var ix = plan.findIndex(function (p) { return p.id === id; });
+    if (ix >= 0)
+        plan.splice(ix, 1);
+    if (toDiscard)
+        discard.add(id);
+    else
+        discard.delete(id);
+    note(toDiscard ? 'Aussortiert' : 'Zurück in den Eingang', id);
+    render();
+}
+function move(id, delta) {
+    var _a;
+    var i = plan.findIndex(function (p) { return p.id === id; }), j = i + delta;
+    if (!running || i < 0 || j < 0 || j >= plan.length)
+        return;
+    _a = __read([plan[j], plan[i]], 2), plan[i] = _a[0], plan[j] = _a[1];
+    note('Reihenfolge geändert', id, 'Position ' + (j + 1));
+    render();
+}
+function moveBefore(id, before) { if (!running || id === before)
+    return; var ix = plan.findIndex(function (p) { return p.id === id; }); if (ix < 0) {
+    add(id, before);
+    return;
+} var p = plan.splice(ix, 1)[0], j = before ? plan.findIndex(function (x) { return x.id === before; }) : -1; if (j < 0)
+    plan.push(p);
+else
+    plan.splice(j, 0, p); note('Reihenfolge geändert', id, 'Position ' + (plan.indexOf(p) + 1)); render(); }
+function duration(id, delta) { var p = plan.find(function (x) { return x.id === id; }); if (!running || !p)
+    return; var val = Math.min(300, Math.max(30, p.seconds + delta)); if (val === p.seconds)
+    return; p.seconds = val; note('Sendezeit geändert', id, fmt(val)); render(); }
+function meta(n) { return "<div class=\"meta\"><span class=\"tag ".concat(category(n.cat), "\">").concat(esc(n.cat), "</span>").concat(n.kind === 'new' ? '<span class="tag eil">Eilmeldung</span>' : n.kind === 'update' ? '<span class="tag update">Update</span>' : '', "<span class=\"tag ").concat(esc(n.status), "\">").concat(statusLabel(n.status), "</span><span>").concat(clockAt(n.received).slice(0, 5), "</span></div>"); }
+function newsHTML(n) { var selected = inPlan(n.id), d = discard.has(n.id); return "<article class=\"news ".concat(n.kind === 'new' ? 'fresh' : n.kind === 'update' ? 'updated' : '', "\" draggable=\"").concat(!selected, "\" data-drag=\"").concat(esc(n.id), "\">").concat(meta(n), "<h3>").concat(esc(n.title), "</h3><p>").concat(esc(n.body), "</p><div class=\"newsfoot\"><span class=\"small\">").concat(esc(n.source), " \u00B7 Vorschlag ").concat(fmt(n.dur), "</span><div>").concat(selected ? '<span class="small oktext">Im Sendeplan</span>' : "<button class=\"primary\" data-action=\"add\" data-id=\"".concat(n.id, "\">+ Senden</button> ").concat(d ? "<button data-action=\"restore\" data-id=\"".concat(n.id, "\">Zur\u00FCckstellen</button>") : "<button data-action=\"discard\" data-id=\"".concat(n.id, "\">Aussortieren</button>")), "</div></div></article>"); }
+function planHTML(p, i) { var n = data.get(p.id); return "<article class=\"planrow ".concat(p.review || n.status !== 'confirmed' ? 'attention' : '', "\" data-planid=\"").concat(p.id, "\" data-drag=\"").concat(p.id, "\" draggable=\"true\"><div class=\"rank\"><span>").concat(i + 1, "</span><span class=\"grip\" title=\"Zum Sortieren ziehen\">\u283F</span></div><div>").concat(meta(n), "<h3>").concat(esc(n.title), "</h3>").concat(p.review ? '<div class="small warntext">Aktualisiert – Beitrag erneut prüfen!</div>' : '').concat(n.status === 'withdrawn' ? '<div class="small warntext">Ursprüngliche Meldung widerlegt. Nur als Korrektur/Einordnung verwenden.</div>' : '', "<details><summary>Meldung lesen</summary><p>").concat(esc(n.body), "</p><p>").concat(esc(n.source), " \u00B7 neuer Vorschlag ").concat(fmt(n.dur), "</p></details><div class=\"controls\"><button data-action=\"up\" data-id=\"").concat(p.id, "\" aria-label=\"Beitrag nach oben\" ").concat(i === 0 ? 'disabled' : '', ">\u2191</button><button data-action=\"down\" data-id=\"").concat(p.id, "\" aria-label=\"Beitrag nach unten\" ").concat(i === plan.length - 1 ? 'disabled' : '', ">\u2193</button><button data-action=\"minus\" data-id=\"").concat(p.id, "\" aria-label=\"30 Sekunden k\u00FCrzen\" ").concat(p.seconds <= 30 ? 'disabled' : '', ">\u2212</button><span class=\"duration\">").concat(fmt(p.seconds), "</span><button data-action=\"plus\" data-id=\"").concat(p.id, "\" aria-label=\"30 Sekunden verl\u00E4ngern\" ").concat(p.seconds >= 300 ? 'disabled' : '', ">+</button>").concat(p.review ? "<button data-action=\"review\" data-id=\"".concat(p.id, "\">Update gepr\u00FCft</button>") : '', "<button data-action=\"remove\" data-id=\"").concat(p.id, "\" title=\"In den Eingang zur\u00FCck\">Zur\u00FCck</button><button class=\"danger\" data-action=\"discard\" data-id=\"").concat(p.id, "\">Streichen</button></div></div></article>"); }
+function render() { var _a, _b; var active = document.activeElement, focusAction = (_a = active === null || active === void 0 ? void 0 : active.dataset) === null || _a === void 0 ? void 0 : _a.action, focusId = (_b = active === null || active === void 0 ? void 0 : active.dataset) === null || _b === void 0 ? void 0 : _b.id; var ps = $('plan').scrollTop, is = $('inbox').scrollTop; var open = __spreadArray([], __read($('plan').querySelectorAll('details[open]')), false).map(function (x) { return x.closest('[data-planid]').dataset.planid; }); var arr = __spreadArray([], __read(data.values()), false).filter(function (n) { return mode === 'all' || (mode === 'discard' ? discard.has(n.id) : !discard.has(n.id) && !inPlan(n.id)); }).sort(function (a, b) { return b.received - a.received || a.order - b.order; }); $('inbox').innerHTML = arr.length ? arr.map(newsHTML).join('') : '<div class="empty">Keine Meldungen in dieser Ansicht.</div>'; $('plan').innerHTML = plan.length ? plan.map(planHTML).join('') : '<div class="empty">Euer Sendeplan ist noch leer.<br>Wählt links eine Nachricht aus oder zieht sie hierher.</div>'; $('inboxCount').textContent = arr.length + ' angezeigt'; $('planCount').textContent = plan.length + ' Beiträge'; $('tabInbox').textContent = 'Eingang (' + __spreadArray([], __read(data.keys()), false).filter(function (id) { return !inPlan(id) && !discard.has(id); }).length + ')'; $('tabDiscard').textContent = 'Aussortiert (' + discard.size + ')'; $('tabAll').textContent = 'Alle (' + data.size + ')'; Array.prototype.slice.call(document.querySelectorAll('[data-tab]')).forEach(function (b) { b.classList.toggle('active', b.dataset.tab === mode); b.setAttribute('aria-pressed', String(b.dataset.tab === mode)); }); open.forEach(function (id) { var el = $('plan').querySelector('[data-planid="' + id + '"] details'); if (el)
+    el.open = true; }); $('plan').scrollTop = ps; $('inbox').scrollTop = is; if (focusAction && focusId) {
+    var el = $('game').querySelector("[data-action=\"".concat(focusAction, "\"][data-id=\"").concat(focusId, "\"]"));
+    if (el && !el.disabled)
+        el.focus();
+} updateMetrics(); }
+function act(action, id) { if (!running)
+    return; switch (action) {
+    case 'add':
+        add(id);
+        break;
+    case 'remove':
+        remove(id);
+        break;
+    case 'discard':
+        remove(id, true);
+        break;
+    case 'restore':
+        discard.delete(id);
+        note('Wieder in den Eingang', id);
+        render();
+        break;
+    case 'up':
+        move(id, -1);
+        break;
+    case 'down':
+        move(id, 1);
+        break;
+    case 'plus':
+        duration(id, 30);
+        break;
+    case 'minus':
+        duration(id, -30);
+        break;
+    case 'review': {
+        var p = plan.find(function (x) { return x.id === id; });
+        if (p) {
+            p.review = false;
+            note('Update geprüft', id);
+            render();
+        }
+        break;
+    }
+} }
+$('game').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b)
+    return; if (b.dataset.tab) {
+    mode = b.dataset.tab;
+    $('inbox').scrollTop = 0;
+    render();
+} if (b.dataset.action)
+    act(b.dataset.action, b.dataset.id); });
+$('game').addEventListener('dragstart', function (e) { var el = e.target.closest('[data-drag]'); if (!running || !el || el.draggable === false) {
+    e.preventDefault();
+    return;
+} drag = el.dataset.drag; e.dataTransfer.setData('text/plain', drag); e.dataTransfer.effectAllowed = 'move'; });
+$('game').addEventListener('dragend', function () { drag = null; Array.prototype.slice.call(document.querySelectorAll('.drop-target,.dropping')).forEach(function (x) { return x.classList.remove('drop-target', 'dropping'); }); });
+$('plan').addEventListener('dragover', function (e) { if (!running)
+    return; e.preventDefault(); e.dataTransfer.dropEffect = 'move'; $('plan').classList.add('dropping'); var target = e.target.closest('[data-planid]'); Array.prototype.slice.call(document.querySelectorAll('.drop-target')).forEach(function (x) { return x.classList.remove('drop-target'); }); if (target)
+    target.classList.add('drop-target'); });
+$('plan').addEventListener('drop', function (e) { e.preventDefault(); if (!running)
+    return; var id = drag || e.dataTransfer.getData('text/plain'), target = e.target.closest('[data-planid]'); Array.prototype.slice.call(document.querySelectorAll('.drop-target,.dropping')).forEach(function (x) { return x.classList.remove('drop-target', 'dropping'); }); if (data.has(id))
+    moveBefore(id, (target === null || target === void 0 ? void 0 : target.dataset.planid) || null); drag = null; });
+$('inbox').addEventListener('dragover', function (e) { if (drag && inPlan(drag))
+    e.preventDefault(); });
+$('inbox').addEventListener('drop', function (e) { e.preventDefault(); var id = drag || e.dataTransfer.getData('text/plain'); if (inPlan(id))
+    remove(id, mode === 'discard'); drag = null; });
+$('soundBtn').addEventListener('click', function () { if (!sound) {
+    try {
+        var A = window.AudioContext || window.webkitAudioContext;
+        if (!A)
+            throw Error();
+        audio = audio || new A();
+        audio.resume().catch(function () { });
+        sound = true;
+        beep();
+    }
+    catch (e) {
+        showToast('Ton ist in diesem Browser nicht verfügbar.');
+        return;
+    }
+}
+else
+    sound = false; $('soundBtn').textContent = 'Ton: ' + (sound ? 'an' : 'aus'); $('soundBtn').setAttribute('aria-pressed', String(sound)); });
+$('helpBtn').addEventListener('click', function () { return showToast('Links + Senden, rechts ↑/↓ sortieren, −/+ Sendezeit ändern. Streichen legt eine Meldung ins Archiv. Updates zu Beiträgen erneut prüfen.'); });
+function end() { if (!running)
+    return; running = false; finished = true; clearInterval(timer); elapsed = TOTAL; $('game').hidden = true; $('finish').hidden = false; $('teamTop').textContent = team + ' · Redaktionsschluss'; $('resultTitle').textContent = team + ' – Nachrichtensendung'; var t = total(), unreviewed = plan.filter(function (p) { return p.review; }).length, unconfirmed = plan.filter(function (p) { return data.get(p.id).status === 'unconfirmed'; }).length, withdrawn = plan.filter(function (p) { return data.get(p.id).status === 'withdrawn'; }).length; var status = t > BUDGET ? 'Sendezeit überschritten um ' + fmt(t - BUDGET) + '.' : t === BUDGET ? 'Sendezeit genau eingehalten.' : 'Sendezeit eingehalten; ' + fmt(BUDGET - t) + ' bleiben frei.'; if (!plan.length)
+    status = 'Kein Beitrag ausgewählt.'; $('resultSummary').innerHTML = "<b>".concat(plan.length, " Beitr\u00E4ge \u00B7 ").concat(fmt(t), " von 15:00 Minuten</b><br><span class=\"").concat(t > BUDGET || !plan.length ? 'warntext' : 'oktext', "\">").concat(esc(status), "</span><br><span class=\"small\">").concat(data.size, " verschiedene Meldungen \u00B7 ").concat(eventIndex, " sp\u00E4tere Eing\u00E4nge/Updates \u00B7 ").concat(discard.size, " aktiv aussortiert \u00B7 ").concat(data.size - plan.length - discard.size, " nicht aufgenommen</span>").concat(unreviewed || unconfirmed || withdrawn ? "<p class=\"warntext\" style=\"margin-top:6px\">Redaktioneller Pr\u00FCfbedarf: ".concat(unreviewed, " ungepr\u00FCfte Updates, ").concat(unconfirmed, " unbest\u00E4tigte Meldungen, ").concat(withdrawn, " widerlegte Ausgangsmeldungen (ggf. als Korrektur).</p>") : ''); var pos = 0; $('resultPlan').innerHTML = plan.length ? '<table><thead><tr><th>Beginn</th><th>Nachricht</th><th>Dauer</th><th>Ressort / Quellenstatus</th></tr></thead><tbody>' + plan.map(function (p, i) { var n = data.get(p.id), s = sendAt(pos); pos += p.seconds; return "<tr><td>".concat(s, "</td><td><b>").concat(i + 1, ". ").concat(esc(n.title), "</b>").concat(p.review ? ' <span class="warntext">(Update offen)</span>' : '', "</td><td>").concat(fmt(p.seconds), "</td><td>").concat(esc(n.cat), " \u00B7 ").concat(statusLabel(n.status), "</td></tr>"); }).join('') + '</tbody></table>' : '<p>Keine Beiträge.</p>'; var out = __spreadArray([], __read(data.values()), false).filter(function (n) { return !inPlan(n.id); }); $('resultDiscard').innerHTML = out.length ? '<table><thead><tr><th>Ressort</th><th>Meldung</th><th>Entscheidung</th></tr></thead><tbody>' + out.map(function (n) { return "<tr><td>".concat(esc(n.cat), "</td><td>").concat(esc(n.title), "</td><td>").concat(discard.has(n.id) ? 'Aussortiert' : 'Nicht aufgenommen', "</td></tr>"); }).join('') + '</tbody></table>' : '<p>Alle Meldungen aufgenommen.</p>'; $('reason1').value = ''; $('reason2').value = ''; window.scrollTo(0, 0); }
+function resultText() { var s = "DEADLINE 20:00 \u2013 ".concat(team, "\nFiktive Unterrichtssimulation\nSendezeit: ").concat(fmt(total()), " / 15:00\n").concat(total() > BUDGET ? 'ÜBERZOGEN um ' + fmt(total() - BUDGET) : 'Budget eingehalten', "\n\nSENDEPLAN\n"); var pos = 0; plan.forEach(function (p, i) { var n = data.get(p.id); s += "".concat(i + 1, ". ").concat(sendAt(pos), " | ").concat(fmt(p.seconds), " | ").concat(n.cat, " | ").concat(n.title, " | ").concat(statusLabel(n.status)).concat(p.review ? ' | Update offen' : '', "\n"); pos += p.seconds; }); s += '\nNICHT GESENDET\n'; __spreadArray([], __read(data.values()), false).filter(function (n) { return !inPlan(n.id); }).forEach(function (n) { return s += "".concat(discard.has(n.id) ? 'Aussortiert' : 'Nicht aufgenommen', " | ").concat(n.cat, " | ").concat(n.title, "\n"); }); s += "\nBEGR\u00DCNDUNGEN\nAufmacher: ".concat($('reason1').value, "\n\u00C4nderung: ").concat($('reason2').value, "\n\nENTSCHEIDUNGSPROTOKOLL\n"); logs.forEach(function (l) { return s += "".concat(l.time, " | ").concat(l.action, " | ").concat(l.title, " ").concat(l.detail ? '| ' + l.detail : '', "\n"); }); return s; }
+$('exportBtn').addEventListener('click', function () { var blob = new Blob(['\ufeff', resultText()], { type: 'text/plain;charset=utf-8' }), url = URL.createObjectURL(blob), a = document.createElement('a'); a.href = url; a.download = 'Sendeplan_' + team.replace(/[^\wäöüÄÖÜß-]+/g, '_') + '.txt'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { return URL.revokeObjectURL(url); }, 2000); });
+$('printBtn').addEventListener('click', function () { $('printReason1').textContent = $('reason1').value; $('printReason2').textContent = $('reason2').value; window.print(); });
+$('restartBtn').addEventListener('click', function () { if (!confirm('Neue Konferenz starten? Das bisherige Ergebnis geht verloren, wenn es nicht gespeichert wurde.'))
+    return; location.reload(); });
+$('startBtn').addEventListener('click', function () { safeStart(false); });
+$('testBtn').addEventListener('click', function () { safeStart(true); });
+function safeStart(test) { try {
+    start(test);
+}
+catch (e) {
+    running = false;
+    clearInterval(timer);
+    $('game').hidden = true;
+    $('start').hidden = false;
+    window.showDiagnostic('Startfehler: ' + (e.message || e), true);
+} }
+window.addEventListener('beforeunload', function (e) { if (running) {
+    e.preventDefault();
+    e.returnValue = '';
+} });
+window.showDiagnostic('Technik bereit – JavaScript und Spielcode wurden geladen.', false);
+$('startBtn').disabled = false;
+$('testBtn').disabled = false;
+
+</script></body></html>
